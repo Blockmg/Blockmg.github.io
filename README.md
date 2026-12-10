@@ -1,33 +1,19 @@
-# gist-604b-assignment1
-GIST 604B Assignment 1: GitHub Repository Management
+# Maiya Block Ngaybe – GIS Portfolio
 
-**Student:** Maiya block Ngaybe
-Course: GIST 604B - Open Source GIS  
-Module 1: Open Source Infrastructure & Workflows  
-Assignment 1: GitHub Repository Management  
-University of Arizona  
+Live site: https://blockmg.github.io
 
-## Learning Goals
-In this assignment, I'm learning:
-- GitHub repository management and organization
-- Professional documentation with Markdown
-- Writing and running Python scripts
-- Using GitHub Codespaces as a cloud development environment
-- Practicing the Git workflow (stage → commit → push)
-- Understanding how open source projects use Issues for collaboration
+## About
+I am a public health researcher and postdoctoral research associate at the University of Arizona, studying how green space affects health and health equity in Southern Arizona and Sub-Saharan Africa. I use open source GIS to build reproducible spatial workflows, from desktop mapping to spatial databases and web maps. This portfolio collects my work from GIST 604B – Open Source GIS.
 
-## Repository Purpose
-This repository demonstrates GitHub skills including:
-- Creating and organizing a professional project structure
-- Writing clear technical documentation
-- Executing Python code in GitHub Codespaces
-- Using Git for version control
-- Creating labeled Issues to model collaborative workflows
+## Projects
+- [Desktop GIS with QGIS](https://github.com/Blockmg/gist_604b_assignment2) – ten QGIS tutorials with saved projects and map outputs
+- [Python GIS & Containerization](https://github.com/Blockmg/gist604b-python-fa26) – pandas, GeoPandas and Rasterio workflows with tests
+- [PostGIS Spatial SQL](https://github.com/Blockmg/gist604b-postgis-fa26) – spatial SQL on New York City data
+- [OSM & PostGIS Spatial Analysis](https://github.com/Blockmg/gist604b-osm-postgis-fa26) – OpenStreetMap analysis of Arizona and Vermont
+- [WebGIS with Leaflet](https://github.com/Blockmg/gist604b-webgis-leaflet-fa26) – interactive web map ([live map](https://blockmg.github.io/gist604b-webgis-leaflet-fa26/))
+- [Arizona Greenspace Preferences](https://github.com/Blockmg/AZgreenspacepreferenceDCE) – discrete choice experiment (outside this course)
 
-## Repository Structure
-- `docs/` - documentation
-- `scripts/` - Python scripts
-
-## Usage
-To run the hello script:
-python scripts/hello.py
+## Skills
+- QGIS, PostgreSQL/PostGIS, spatial SQL, OpenStreetMap, Leaflet
+- Python (pandas, GeoPandas, Rasterio, Shapely, matplotlib), R, Quarto
+- Git, GitHub, GitHub Pages, Docker, Jupyter, VS Code
