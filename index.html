@@ -6,10 +6,23 @@
 -->
 <html>
 	<head>
-		<title>Prologue by HTML5 UP</title>
+		<title>Maiya Block Ngaybe | GIS Portfolio</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<!-- Portfolio color palette: forest green to desert tan -->
+		<style>
+			#header { background: #2f4a2f; }
+			#nav ul li a.active { background: #3f5f3c; }
+			#nav ul li a.active span:before, #nav ul li a span:before { color: #d6be96; }
+			.button { background-color: #6e8c5f; }
+			.button:hover { background-color: #85a375; }
+			#main > section.two { background-color: #f5efe3; }
+			#main > section.three { background-color: #ece0c8; }
+			#main > section.four { background-color: #f5efe3; }
+			.item p { margin: 0 0 0.5em 0; text-align: left; font-size: 0.9em; }
+			.item header { padding: 0.5em 1em 1em 1em; }
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -20,16 +33,17 @@
 
 					<!-- Logo -->
 						<div id="logo">
-							<span class="image avatar48"><img src="images/avatar.jpg" alt="" /></span>
-							<h1 id="title">Jane Doe</h1>
-							<p>Hyperspace Engineer</p>
+							<span class="image avatar48"><img src="images/avatar.jpg" alt="Maiya Block Ngaybe" /></span>
+							<h1 id="title">Maiya Block Ngaybe</h1>
+							<p>Public Health &amp; GIS Researcher</p>
 						</div>
 
 					<!-- Nav -->
 						<nav id="nav">
 							<ul>
 								<li><a href="#top" id="top-link"><span class="icon solid fa-home">Intro</span></a></li>
-								<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">Portfolio</span></a></li>
+								<li><a href="#portfolio" id="portfolio-link"><span class="icon solid fa-th">Projects</span></a></li>
+								<li><a href="#skills" id="skills-link"><span class="icon solid fa-tools">Skills</span></a></li>
 								<li><a href="#about" id="about-link"><span class="icon solid fa-user">About Me</span></a></li>
 								<li><a href="#contact" id="contact-link"><span class="icon solid fa-envelope">Contact</span></a></li>
 							</ul>
@@ -41,11 +55,8 @@
 
 					<!-- Social Icons -->
 						<ul class="icons">
-							<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-							<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-							<li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
-							<li><a href="#" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+							<li><a href="https://github.com/Blockmg" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+							<li><a href="mailto:mgblock@arizona.edu" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
 						</ul>
 
 				</div>
@@ -60,14 +71,13 @@
 						<div class="container">
 
 							<header>
-								<h2 class="alt">Hi! I'm <strong>Prologue</strong>, a <a href="http://html5up.net/license">free</a> responsive<br />
-								site template designed by <a href="http://html5up.net">HTML5 UP</a>.</h2>
-								<p>Ligula scelerisque justo sem accumsan diam quis<br />
-								vitae natoque dictum sollicitudin elementum.</p>
+								<h2 class="alt">Hi, I'm <strong>Maiya Block Ngaybe</strong>, a public health researcher<br />
+								who uses open source GIS to study green space, health, and equity.</h2>
+								<p>This portfolio brings together my work from GIST 604B &ndash; Open Source GIS at the University of Arizona.</p>
 							</header>
 
 							<footer>
-								<a href="#portfolio" class="button scrolly">Magna Aliquam</a>
+								<a href="#portfolio" class="button scrolly">See My Projects</a>
 							</footer>
 
 						</div>
@@ -78,54 +88,75 @@
 						<div class="container">
 
 							<header>
-								<h2>Portfolio</h2>
+								<h2>Projects</h2>
 							</header>
 
-							<p>Vitae natoque dictum etiam semper magnis enim feugiat convallis convallis
-							egestas rhoncus ridiculus in quis risus amet curabitur tempor orci penatibus.
-							Tellus erat mauris ipsum fermentum etiam vivamus eget. Nunc nibh morbi quis
-							fusce hendrerit lacus ridiculus.</p>
+							<p>Each project below links to its GitHub repository, where a README explains what I built and how to run it.</p>
 
 							<div class="row">
 								<div class="col-4 col-12-mobile">
 									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic02.jpg" alt="" /></a>
+										<a href="https://github.com/Blockmg/gist_604b_assignment2" class="image fit"><img src="images/a2.jpg" alt="QGIS map" /></a>
 										<header>
-											<h3>Ipsum Feugiat</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic03.jpg" alt="" /></a>
-										<header>
-											<h3>Rhoncus Semper</h3>
+											<h3>Desktop GIS with QGIS</h3>
+											<p>Ten QGIS tutorials covering styling, projections, table and spatial joins, spatial queries, and raster analysis, each saved as a project with a map output.</p>
+											<p><strong>Tools:</strong> QGIS</p>
+											<p><a href="https://github.com/Blockmg/gist_604b_assignment2">GitHub repository</a></p>
 										</header>
 									</article>
 								</div>
 								<div class="col-4 col-12-mobile">
 									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a>
+										<a href="https://github.com/Blockmg/gist604b-python-fa26" class="image fit"><img src="images/a3.jpg" alt="Python GIS" /></a>
 										<header>
-											<h3>Magna Nullam</h3>
-										</header>
-									</article>
-									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
-										<header>
-											<h3>Natoque Vitae</h3>
+											<h3>Python GIS &amp; Containers</h3>
+											<p>Tested Python functions for tabular and vector data processing, plus a raster remote-sensing workflow, built in a containerized Codespaces environment.</p>
+											<p><strong>Tools:</strong> Python, pandas, GeoPandas, Rasterio, pytest, Docker</p>
+											<p><a href="https://github.com/Blockmg/gist604b-python-fa26">GitHub repository</a></p>
 										</header>
 									</article>
 								</div>
 								<div class="col-4 col-12-mobile">
 									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a>
+										<a href="https://github.com/Blockmg/gist604b-postgis-fa26" class="image fit"><img src="images/a4.jpg" alt="PostGIS" /></a>
 										<header>
-											<h3>Dolor Penatibus</h3>
+											<h3>PostGIS Spatial SQL</h3>
+											<p>Loaded New York City census, street, neighborhood and subway data into PostGIS and answered 20 questions with attribute, geometry, spatial relationship and spatial join queries.</p>
+											<p><strong>Tools:</strong> PostgreSQL, PostGIS, SQL, Docker</p>
+											<p><a href="https://github.com/Blockmg/gist604b-postgis-fa26">GitHub repository</a></p>
 										</header>
 									</article>
+								</div>
+								<div class="col-4 col-12-mobile">
 									<article class="item">
-										<a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a>
+										<a href="https://github.com/Blockmg/gist604b-osm-postgis-fa26" class="image fit"><img src="images/a5.jpg" alt="OSM and PostGIS" /></a>
 										<header>
-											<h3>Orci Convallis</h3>
+											<h3>OSM &amp; PostGIS Analysis</h3>
+											<p>Built a reusable Python workflow to load OpenStreetMap data into PostGIS, then analyzed Arizona and Vermont: parks, county forest cover, and schools within walking distance of a park.</p>
+											<p><strong>Tools:</strong> OpenStreetMap, PostGIS, Python, SQLAlchemy, GeoPandas, Jupyter</p>
+											<p><a href="https://github.com/Blockmg/gist604b-osm-postgis-fa26">GitHub repository</a></p>
+										</header>
+									</article>
+								</div>
+								<div class="col-4 col-12-mobile">
+									<article class="item">
+										<a href="https://github.com/Blockmg/gist604b-webgis-leaflet-fa26" class="image fit"><img src="images/a6.jpg" alt="Leaflet web map" /></a>
+										<header>
+											<h3>WebGIS with Leaflet</h3>
+											<p>An interactive Leaflet web map of Vermont parks, rivers and schools, with schools colored by whether they are within 400 m of a park, built from data exported from my PostGIS analysis.</p>
+											<p><strong>Tools:</strong> Leaflet, JavaScript, HTML/CSS, GitHub Pages</p>
+											<p><a href="https://github.com/Blockmg/gist604b-webgis-leaflet-fa26">GitHub repository</a> | <a href="https://blockmg.github.io/gist604b-webgis-leaflet-fa26/">Live map</a></p>
+										</header>
+									</article>
+								</div>
+								<div class="col-4 col-12-mobile">
+									<article class="item">
+										<a href="https://github.com/Blockmg/AZgreenspacepreferenceDCE" class="image fit"><img src="images/dce.jpg" alt="Greenspace preferences" /></a>
+										<header>
+											<h3>Arizona Greenspace Preferences</h3>
+											<p>Research outside this course: a discrete choice experiment on what Arizona residents value in green space, analyzed in R.</p>
+											<p><strong>Tools:</strong> R, Quarto, Apollo choice modeling</p>
+											<p><a href="https://github.com/Blockmg/AZgreenspacepreferenceDCE">GitHub repository</a></p>
 										</header>
 									</article>
 								</div>
@@ -134,51 +165,62 @@
 						</div>
 					</section>
 
+				<!-- Skills -->
+					<section id="skills" class="three">
+						<div class="container">
+
+							<header>
+								<h2>Skills</h2>
+							</header>
+
+							<div class="row">
+								<div class="col-6 col-12-mobile" style="text-align:left;">
+									<h4>GIS &amp; Spatial Data</h4>
+									<ul>
+										<li>QGIS (vector and raster analysis, cartography)</li>
+										<li>PostgreSQL / PostGIS and spatial SQL</li>
+										<li>OpenStreetMap data (Geofabrik extracts)</li>
+										<li>Leaflet web mapping</li>
+									</ul>
+								</div>
+								<div class="col-6 col-12-mobile" style="text-align:left;">
+									<h4>Programming &amp; Workflow</h4>
+									<ul>
+										<li>Python: pandas, GeoPandas, Rasterio, Shapely, matplotlib</li>
+										<li>R and Quarto</li>
+										<li>Git, GitHub, GitHub Pages, Codespaces</li>
+										<li>Docker containers, Jupyter notebooks, VS Code</li>
+									</ul>
+								</div>
+							</div>
+
+						</div>
+					</section>
+
 				<!-- About Me -->
-					<section id="about" class="three">
+					<section id="about" class="four">
 						<div class="container">
 
 							<header>
 								<h2>About Me</h2>
 							</header>
 
-							<a href="#" class="image featured"><img src="images/pic08.jpg" alt="" /></a>
-
-							<p>Tincidunt eu elit diam magnis pretium accumsan etiam id urna. Ridiculus
-							ultricies curae quis et rhoncus velit. Lobortis elementum aliquet nec vitae
-							laoreet eget cubilia quam non etiam odio tincidunt montes. Elementum sem
-							parturient nulla quam placerat viverra mauris non cum elit tempus ullamcorper
-							dolor. Libero rutrum ut lacinia donec curae mus vel quisque sociis nec
-							ornare iaculis.</p>
+							<p>I am a postdoctoral research associate at the University of Arizona's Mel and Enid Zuckerman College of Public Health, with a PhD in Health Behavior and Health Promotion. My research looks at how green space shapes health and health equity, in Southern Arizona and in Sub-Saharan Africa, using community-engaged and participatory methods.</p>
+							<p>I took Open Source GIS to build reproducible spatial workflows for this research, from desktop mapping in QGIS to spatial databases, Python analysis, and web maps. I care about open tools because they help communities access and own their own data.</p>
 
 						</div>
 					</section>
 
 				<!-- Contact -->
-					<section id="contact" class="four">
+					<section id="contact" class="two">
 						<div class="container">
 
 							<header>
 								<h2>Contact</h2>
 							</header>
 
-							<p>Elementum sem parturient nulla quam placerat viverra
-							mauris non cum elit tempus ullamcorper dolor. Libero rutrum ut lacinia
-							donec curae mus. Eleifend id porttitor ac ultricies lobortis sem nunc
-							orci ridiculus faucibus a consectetur. Porttitor curae mauris urna mi dolor.</p>
-
-							<form method="post" action="#">
-								<div class="row">
-									<div class="col-6 col-12-mobile"><input type="text" name="name" placeholder="Name" /></div>
-									<div class="col-6 col-12-mobile"><input type="text" name="email" placeholder="Email" /></div>
-									<div class="col-12">
-										<textarea name="message" placeholder="Message"></textarea>
-									</div>
-									<div class="col-12">
-										<input type="submit" value="Send Message" />
-									</div>
-								</div>
-							</form>
+							<p>Email: <a href="mailto:mgblock@arizona.edu">mgblock@arizona.edu</a><br />
+							GitHub: <a href="https://github.com/Blockmg">github.com/Blockmg</a></p>
 
 						</div>
 					</section>
@@ -190,7 +232,7 @@
 
 				<!-- Copyright -->
 					<ul class="copyright">
-						<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						<li>&copy; Maiya Block Ngaybe. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
 					</ul>
 
 			</div>
